@@ -2,8 +2,8 @@
 # Author: Nikolay Dvurechensky
 # Site: https://dvurechensky.pro/
 # Gmail: dvurechenskysoft@gmail.com
-# Last Updated: 30 ноября 2026 09:14:38
-# Version: 1.0.237
+# Last Updated: 01 декабря 2026 13:16:34
+# Version: 1.0.238
 # ========================================
 # app\binnexus\infra\fs.py
 
