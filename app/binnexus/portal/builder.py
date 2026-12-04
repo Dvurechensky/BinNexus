@@ -2,8 +2,8 @@
 # Author: Nikolay Dvurechensky
 # Site: https://dvurechensky.pro/
 # Gmail: dvurechenskysoft@gmail.com
-# Last Updated: 03 декабря 2026 11:18:46
-# Version: 1.0.240
+# Last Updated: 04 декабря 2026 06:50:21
+# Version: 1.0.241
 # ========================================
 # app\binnexus\portal\builder.py
 
