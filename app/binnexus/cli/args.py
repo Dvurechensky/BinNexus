@@ -2,8 +2,8 @@
 # Author: Nikolay Dvurechensky
 # Site: https://dvurechensky.pro/
 # Gmail: dvurechenskysoft@gmail.com
-# Last Updated: 30 декабря 2026 06:50:21
-# Version: 1.0.267
+# Last Updated: 31 декабря 2026 13:28:02
+# Version: 1.0.268
 # ========================================
 # app\binnexus\cli\args.py
 
